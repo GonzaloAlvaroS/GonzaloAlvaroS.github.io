@@ -1,0 +1,1031 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+:root{
+    font-size: 18px;
+}
+body{
+    background-color: #f5f4f1;
+}
+h1{
+	font-size: 3rem;
+	font-family: fuenteH1;
+}
+h2{
+	font-size: 2rem;
+	font-family: fuenteH2;
+}
+h3{
+	font-size: 1.8rem;
+	font-family: fuenteH3H4;
+}
+h4{
+	font-size: 1.6rem;
+	font-family: fuenteH3H4;
+}
+h5{
+	font-size: 1.4rem;
+	font-family: fuenteH5H6;
+}
+h6{
+	font-size: 1.2rem;
+	font-family: fuenteH5H6;
+}
+p{
+	font-size: 1rem;
+	font-family: fuentetexto;
+}
+@font-face {
+	font-family: fuenteLink;
+	src: url(fonts/Poppins-Regular.ttf);
+}
+@font-face {
+	font-family: fuenteH1;
+	src: url(fonts/Poppins-Regular.ttf);
+}
+@font-face {
+	font-family: fuenteH2;
+	src: url(fonts/Montserrat-VariableFont_wght.ttf);
+}
+@font-face {
+	font-family: fuenteH3H4;
+	src: url(fonts/Montserrat-VariableFont_wght.ttf);
+}
+@font-face {
+	font-family: fuenteH5H6;
+	src: url(fonts/Montserrat-VariableFont_wght.ttf);
+}
+@font-face {
+	font-family: fuentetexto;
+	src: url(fonts/Nunito-VariableFont_wght.ttf);
+}
+
+.home-background{
+    background: url(media/fondobh.jpg) left;
+    background-size: cover;
+}
+.home-background::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(rgba(128, 0, 128, 0.3), transparent);
+    mix-blend-mode: screen; /* Hace que se mezcle con la imagen */
+    pointer-events: none;
+}
+.home-todo{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.home-content{
+    width: 100%;
+    padding: 30px;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    color: white;
+}
+.home-content h1,.home-content h5, .home-content p{
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.4);
+}
+.home-content h1{
+    font-size: 2.2rem;
+    transition: 0.3s ease-in-out;
+}
+.home-content h5{
+    color: rgb(231, 184, 27);
+}
+.home-content p{
+    width: 53%;
+    text-align: justify;
+}
+.home-content a{
+    background-color: rgb(125, 29, 214);
+    padding: 15px 25px;
+    font-family: fuenteLink;
+    font-size: 20px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.5s ease-in;
+}
+.home-content a:hover{
+    transform: scale(1.05) !important;
+    background-color: #7f39c0;
+    box-shadow: 0 0 10px rgba(128, 0, 128, 0.8);
+}
+.title-glow:hover {
+    text-shadow: 0 0 10px rgba(240, 222, 120, 0.8);
+}
+.fondo-paginas{
+    background-color: #f5f4f1;
+}
+.contenedor-todo, .contenedor-todo2{
+    width: 100%;
+    height: auto;
+}
+.section1{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 25px;
+}
+.section1-title{
+    width: 100%;
+    margin-top: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.section1-title h1{
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+.section1-subtitle{
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+.section1-subtitle h2{
+    white-space: nowrap;
+}
+.section1-content{
+    width: 86%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.section2{
+    width: 100%;
+    margin: 40px 0;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 25px;
+}
+.section2-all{
+    width: 90%;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    box-shadow: #E5E7EB 3px 3px 6px;;
+}
+.section2-column1{
+    width: 60%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.section2-title{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 20px;
+}
+.section2-title h3{
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+.circulo-color{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: black;
+    border: none;
+}
+.section2-content{
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    text-align: justify;
+    gap: 15px;
+}
+.section2-buttons{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 25px;
+}
+.section2-column2{
+    width: 40%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.section2-image {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cliente{
+    color: rgb(243, 179, 19);
+    font-weight: 600;
+}
+.section2-image img {
+    width: 100%;
+    border-radius: 15px;
+    height: auto;
+    transition: opacity 0.3s ease-in-out;
+}
+.image-default {
+    position: relative;
+    display: block;
+}
+
+.contenedor-circulos{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.linea{
+    height: 5px;
+    background-color: #7C3AED;
+	margin: 0 auto;
+    z-index: 1000;
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+    color: white; 
+}
+#linea2{
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+#linea1{
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+.cursorpoint{
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+}
+.cursorpoint img{
+    width: 15px;
+    height: auto;
+}
+#color1{
+    background-color: #1F1863;
+}
+#color2{
+    background-color: #7ABAEA;
+}
+#color3{
+    background-color: #DEE8FF;
+}
+#color4{
+    background-color: #b9ebac;
+}
+#color5{
+    background-color: #387A3D;
+}
+#color6{
+    background-color: #FFEFBC;
+}
+#color7{
+    background-color: #000000;
+}
+#color8{
+    background-color: #161616;
+}
+#color9{
+    background-color: #d39000;
+}
+#color10{
+    background-color: #F04545;
+}
+#color11{
+    background-color: #161616;
+}
+.fade-in {
+    opacity: 0;
+    animation: fadeInAnimation 1s ease-out forwards;
+    animation-delay: 1.8s;
+}
+.titulo {
+    width: 100%; 
+    display: flex; 
+    align-items: start;
+    justify-content: start;
+    position: relative;
+}
+.titulo h1 {
+    font-family: fuenteH1;
+    position: relative;
+}
+  
+.titulo h1:after {
+    width: 100%;
+    height: 100%;
+    top: 50%;
+    left: 0;
+    content: "";
+    line-height: 48px; 
+    animation: abomination1 1.5s linear 1;
+    animation-fill-mode: forwards;
+}
+  
+    @keyframes abomination1 {
+    0% { content: "G"; }
+    5% { content: "Go"; }
+    10% { content: "Gon"; }
+    15% { content: "Gonz"; }
+    20% { content: "Gonza"; }
+    25% { content: "Gonzal"; }
+    30% { content: "Gonzalo"; }
+    35% { content: "Gonzalo "; }
+    40% { content: "Gonzalo G"; }
+    45% { content: "Gonzalo Gu"; }
+    50% { content: "Gonzalo Gui"; }
+    55% { content: "Gonzalo Guil"; }
+    60% { content: "Gonzalo Guill"; }
+    62% { content: "Gonzalo Guille"; }
+    64% { content: "Gonzalo Guiller"; }
+    66% { content: "Gonzalo Guillerm"; }
+    68% { content: "Gonzalo Guillermo"; }
+    70% { content: "Gonzalo Guillermo "; }
+    72% { content: "Gonzalo Guillermo Á"; }
+    74% { content: "Gonzalo Guillermo Ál"; }
+    76% { content: "Gonzalo Guillermo Álv"; }
+    78% { content: "Gonzalo Guillermo Álva"; }
+    80% { content: "Gonzalo Guillermo Álvar"; }
+    82% { content: "Gonzalo Guillermo Álvaro"; }
+    84% { content: "Gonzalo Guillermo Álvaro "; }
+    86% { content: "Gonzalo Guillermo Álvaro S"; }
+    88% { content: "Gonzalo Guillermo Álvaro Su"; }
+    90% { content: "Gonzalo Guillermo Álvaro Suá"; }
+    92% { content: "Gonzalo Guillermo Álvaro Suár"; }
+    94% { content: "Gonzalo Guillermo Álvaro Suáre"; }
+    96% { content: "Gonzalo Guillermo Álvaro Suárez"; }
+    100% { content: "Gonzalo Guillermo Álvaro Suárez"; }
+}
+
+@keyframes fadeInAnimation {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+.boton-regreso{
+    width: 30%;
+    padding: 20px;
+    position: absolute;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+}
+.boton-regreso img{
+    width: 22px;
+    height: auto;
+}
+.boton-principal{
+    padding: 8px 18px;
+    color: white;
+    background-color: #7C3AED;
+    text-align: center;
+    font-family: fuenteLink;
+    font-size: 20px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);;
+}
+.botonregreso{
+    padding: 12px 12px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #7C3AED;
+    text-align: center;
+    font-family: fuenteLink;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.8s;
+}
+.botonregreso:hover{
+    transform: scale(1.05);
+    background-color: #905bc2;
+}
+
+/* =====================================================
+   RESPONSIVE - HOME
+   ===================================================== */
+
+/* -------------------------
+   CELULAR: 320px - 450px
+   ------------------------- */
+@media (min-width: 320px) and (max-width: 450px) {
+
+    .home-background {
+        position: relative;
+        min-height: 100vh;
+    }
+
+    .home-background::after {
+        height: 100%;
+    }
+
+    .home-todo {
+        min-height: 100vh;
+        height: auto;
+        padding: 40px 15px 40px;
+        box-sizing: border-box;
+        justify-content: center;
+    }
+
+    .home-content {
+        width: 100%;
+        padding: 20px 10px;
+        gap: 14px;
+        box-sizing: border-box;
+    }
+
+    .home-content h1 {
+        font-size: 1.8rem;
+        line-height: 1.2;
+    }
+
+    .home-content h5 {
+        font-size: 1rem;
+        line-height: 1.4;
+    }
+
+    .home-content p {
+        width: 100%;
+        font-size: 0.95rem;
+        line-height: 1.6;
+        text-align: left;
+    }
+
+    .home-content a {
+        padding: 12px 20px;
+        font-size: 17px;
+        border-radius: 12px;
+        align-self: flex-start;
+    }
+}
+
+
+/* -------------------------
+   TABLET: 500px - 820px
+   ------------------------- */
+@media (min-width: 500px) and (max-width: 820px) {
+
+    .home-background {
+        position: relative;
+        min-height: 100vh;
+        background-position: center;
+    }
+
+    .home-todo {
+        min-height: 100vh;
+        height: auto;
+        padding: 80px 35px 50px;
+        box-sizing: border-box;
+    }
+
+    .home-content {
+        width: 100%;
+        max-width: 700px;
+        padding: 25px;
+        gap: 17px;
+        box-sizing: border-box;
+    }
+
+    .home-content h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+
+    .home-content h5 {
+        font-size: 1.1rem;
+        line-height: 1.4;
+    }
+
+    .home-content p {
+        width: 85%;
+        font-size: 1rem;
+        line-height: 1.6;
+        text-align: justify;
+    }
+
+    .home-content a {
+        padding: 14px 23px;
+        font-size: 18px;
+        border-radius: 13px;
+    }
+}
+
+
+/* -------------------------
+   LAPTOP: 1024px - 1440px
+   ------------------------- */
+@media (min-width: 1024px) and (max-width: 1440px) {
+
+    .home-background {
+        position: relative;
+        min-height: 100vh;
+        background-position: center;
+    }
+
+    .home-todo {
+        min-height: 100vh;
+        height: auto;
+        padding: 60px 40px;
+        box-sizing: border-box;
+    }
+
+    .home-content {
+        width: 100%;
+        max-width: 1300px;
+        padding: 30px;
+        gap: 20px;
+        box-sizing: border-box;
+    }
+
+    .home-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .home-content h5 {
+        font-size: 1.1rem;
+    }
+
+    .home-content p {
+        width: 53%;
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    .home-content a {
+        padding: 15px 25px;
+        font-size: 20px;
+    }
+}
+
+/* =========================================================
+   RESPONSIVE - PÁGINA DE PROYECTOS
+   ========================================================= */
+
+
+/* =========================================================
+   CELULAR: 320px - 450px
+   ========================================================= */
+
+@media (min-width: 320px) and (max-width: 450px) {
+
+    .fondo-paginas {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* ---------- BOTÓN REGRESO ---------- */
+
+    .boton-regreso {
+        width: auto;
+        padding: 15px;
+        position: relative;
+        z-index: 10;
+    }
+
+    .botonregreso {
+        padding: 10px;
+    }
+
+    .boton-regreso img {
+        width: 20px;
+    }
+
+
+    /* ---------- TÍTULO PRINCIPAL ---------- */
+
+    .section1 {
+        width: 100%;
+        gap: 18px;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+
+    .section1-title {
+        margin-top: 10px;
+    }
+
+    .section1-title h1 {
+        font-size: 1.5rem;
+        line-height: 1.2;
+    }
+
+    .section1-subtitle {
+        width: 100%;
+    }
+
+
+    /* ---------- CONTENEDOR DE PROYECTOS ---------- */
+
+    .contenedor-todo2 {
+        width: 100%;
+    }
+
+
+    /* ---------- CADA PROYECTO ---------- */
+
+    .section2 {
+        width: 100%;
+        margin: 25px 0;
+        gap: 15px;
+    }
+
+    .section2-all {
+        width: calc(100% - 30px);
+        padding: 18px;
+        box-sizing: border-box;
+
+        flex-direction: column;
+        gap: 25px;
+
+        border-radius: 12px;
+    }
+
+
+    /* ---------- INFORMACIÓN ---------- */
+
+    .section2-column1 {
+        width: 100%;
+        height: auto;
+        gap: 15px;
+    }
+
+    .section2-title {
+        width: 100%;
+        gap: 10px;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .section2-title h3 {
+        font-size: 1.15rem;
+        line-height: 1.4;
+        margin: 0;
+    }
+
+
+    /* ---------- CÍRCULOS ---------- */
+
+    .contenedor-circulos {
+        gap: 7px;
+    }
+
+    .circulo-color {
+        width: 19px;
+        height: 19px;
+        flex-shrink: 0;
+    }
+
+
+    /* ---------- DESCRIPCIÓN ---------- */
+
+    .section2-content {
+        width: 100%;
+        text-align: left;
+        gap: 10px;
+    }
+
+    .section2-content p {
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin: 0;
+    }
+
+    .cliente {
+        font-size: 0.9rem !important;
+        text-align: center;
+    }
+
+
+    /* ---------- TECNOLOGÍAS ---------- */
+
+    .cursorpoint {
+        width: 100%;
+    }
+
+    .cursorpoint p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+        margin: 0;
+    }
+
+
+    /* ---------- BOTONES ---------- */
+
+    .section2-buttons {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+    }
+
+    .section2-buttons .boton-principal {
+        font-size: 16px;
+        padding: 10px 14px;
+        border-radius: 8px;
+    }
+
+
+    /* ---------- IMAGEN ---------- */
+
+    .section2-column2 {
+        width: 100%;
+        height: auto;
+    }
+
+    .section2-image {
+        width: 100%;
+    }
+
+    .section2-image img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+}
+
+
+/* =========================================================
+   TABLET: 500px - 820px
+   ========================================================= */
+
+/* =========================================================
+   TABLET: 500px - 820px
+   ========================================================= */
+
+@media (min-width: 500px) and (max-width: 820px) {
+
+    .fondo-paginas {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* ---------- BOTÓN REGRESO ---------- */
+
+    .boton-regreso {
+        width: auto;
+        padding: 20px;
+        position: relative;
+        z-index: 10;
+    }
+
+
+    /* ---------- TÍTULO ---------- */
+
+    .section1 {
+        width: 100%;
+        gap: 20px;
+        padding: 0 30px;
+        box-sizing: border-box;
+    }
+
+    .section1-title {
+        margin-top: 10px;
+    }
+
+    .section1-title h1 {
+        font-size: 2rem;
+    }
+
+    .section1-subtitle {
+        width: 95%;
+    }
+
+
+    /* ---------- PROYECTOS ---------- */
+
+    .section2 {
+        width: 100%;
+        margin: 30px 0;
+    }
+
+    .section2-all {
+        width: 90%;
+        padding: 25px;
+        box-sizing: border-box;
+
+        /* Una sola columna */
+        flex-direction: column;
+
+        gap: 25px;
+    }
+
+
+    /* ---------- INFORMACIÓN ---------- */
+
+    .section2-column1 {
+        width: 100%;
+        height: auto;
+        gap: 18px;
+    }
+
+    .section2-title {
+        width: 100%;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .section2-title h3 {
+        font-size: 1.25rem;
+        line-height: 1.4;
+    }
+
+
+    /* ---------- CÍRCULOS ---------- */
+
+    .contenedor-circulos {
+        gap: 8px;
+    }
+
+    .circulo-color {
+        width: 22px;
+        height: 22px;
+    }
+
+
+    /* ---------- DESCRIPCIÓN ---------- */
+
+    .section2-content {
+        width: 100%;
+    }
+
+    .section2-content p {
+        font-size: 1rem;
+        line-height: 1.6;
+        text-align: justify;
+    }
+
+
+    /* ---------- TECNOLOGÍAS ---------- */
+
+    .cursorpoint {
+        width: 100%;
+    }
+
+    .cursorpoint p {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+
+
+    /* ---------- BOTONES ---------- */
+
+    .section2-buttons {
+        width: 100%;
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+
+    .section2-buttons .boton-principal {
+        font-size: 17px;
+        padding: 10px 16px;
+    }
+
+
+    /* ---------- IMAGEN ---------- */
+
+    .section2-column2 {
+        width: 100%;
+        height: auto;
+    }
+
+    .section2-image {
+        width: 100%;
+    }
+
+    .section2-image img {
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+    }
+}
+
+
+/* =========================================================
+   LAPTOP: 1024px - 1440px
+   ========================================================= */
+
+@media (min-width: 1024px) and (max-width: 1440px) {
+
+    .fondo-paginas {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+
+    /* ---------- BOTÓN REGRESO ---------- */
+
+    .boton-regreso {
+        width: auto;
+        padding: 20px;
+        z-index: 10;
+    }
+
+
+    /* ---------- TÍTULO ---------- */
+
+    .section1 {
+        width: 100%;
+    }
+
+    .section1-title h1 {
+        font-size: 2.2rem;
+    }
+
+    .section1-subtitle {
+        width: 90%;
+    }
+
+
+    /* ---------- PROYECTOS ---------- */
+
+    .section2 {
+        margin: 35px 0;
+    }
+
+    .section2-all {
+        width: 90%;
+        max-width: 1300px;
+        padding: 25px;
+        box-sizing: border-box;
+        gap: 30px;
+    }
+
+
+    /* ---------- COLUMNAS ---------- */
+
+    .section2-column1 {
+        width: 60%;
+    }
+
+    .section2-column2 {
+        width: 40%;
+    }
+
+
+    /* ---------- TEXTO ---------- */
+
+    .section2-title h3 {
+        font-size: 1.2rem;
+    }
+
+    .section2-content p {
+        line-height: 1.6;
+    }
+
+
+    /* ---------- IMAGEN ---------- */
+
+    .section2-image img {
+        width: 100%;
+        height: auto;
+    }
+}
