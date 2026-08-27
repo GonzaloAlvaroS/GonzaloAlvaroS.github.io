@@ -251,6 +251,7 @@ p{
 .cliente{
     color: rgb(243, 179, 19);
     font-weight: 600;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
 }
 .section2-image img {
     width: 100%;
